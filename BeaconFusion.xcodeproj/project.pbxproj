@@ -1,0 +1,347 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2EFDC1F855A1F36E8CFD39ED /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1993366CEED59F0BBF6B044 /* SettingsView.swift */; };
+		3EA3CC85F63BC83D7D0DA43E /* Parsers.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8DFDDE74B67EADC9EC5D743 /* Parsers.swift */; };
+		4682F5F5023B550C5161133D /* BeaconFusionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B61126767C6CF6BF15ABC72 /* BeaconFusionApp.swift */; };
+		7BA2A50017AF5782A72E0B45 /* EMAFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 336D86FF787F401C0A103424 /* EMAFilter.swift */; };
+		8ED9E4FFC27776A32CC71B38 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C55065568A6B90A3F8429A95 /* ContentView.swift */; };
+		CC9F60D0107A642D0064962D /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3A40C9EF985C89CF1A3717A /* Models.swift */; };
+		CDB3A480E6FD3010E46500E3 /* BluetoothScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4AC23B6DA1C0002BB13D54E /* BluetoothScanner.swift */; };
+		D13C5A5E1FDE871EB8EEBA00 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D40914D8FCF5971661AD9F /* AppState.swift */; };
+		D6925FDA7FD421C494CC7867 /* UIKitShim.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2EB953B11E46E9430EE2C50 /* UIKitShim.swift */; };
+		F2E7335DBDFEECAF7A5A32BB /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14DB60762C25DD641C63D1F4 /* DetailView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06D40914D8FCF5971661AD9F /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		14DB60762C25DD641C63D1F4 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		336D86FF787F401C0A103424 /* EMAFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EMAFilter.swift; sourceTree = "<group>"; };
+		3B23E634AD113FE69CC016F5 /* BeaconFusion.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BeaconFusion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F3786717D62D9A240996B1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5B61126767C6CF6BF15ABC72 /* BeaconFusionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeaconFusionApp.swift; sourceTree = "<group>"; };
+		B8DFDDE74B67EADC9EC5D743 /* Parsers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parsers.swift; sourceTree = "<group>"; };
+		C1993366CEED59F0BBF6B044 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		C4AC23B6DA1C0002BB13D54E /* BluetoothScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BluetoothScanner.swift; sourceTree = "<group>"; };
+		C55065568A6B90A3F8429A95 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D2EB953B11E46E9430EE2C50 /* UIKitShim.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIKitShim.swift; sourceTree = "<group>"; };
+		E3A40C9EF985C89CF1A3717A /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		E45F7262557C845B6ADC83BA /* BeaconFusion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BeaconFusion.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		16DF8E0DF16F23897397F88D = {
+			isa = PBXGroup;
+			children = (
+				F04912897FFD853713D4F36D /* BeaconFusion */,
+				1E555BA2E4B61330B1B80ACD /* Resources */,
+				1B18F54BE9479E97D2AB1E98 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1B18F54BE9479E97D2AB1E98 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3B23E634AD113FE69CC016F5 /* BeaconFusion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1E555BA2E4B61330B1B80ACD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E45F7262557C845B6ADC83BA /* BeaconFusion.entitlements */,
+				3F3786717D62D9A240996B1B /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		F04912897FFD853713D4F36D /* BeaconFusion */ = {
+			isa = PBXGroup;
+			children = (
+				06D40914D8FCF5971661AD9F /* AppState.swift */,
+				5B61126767C6CF6BF15ABC72 /* BeaconFusionApp.swift */,
+				C4AC23B6DA1C0002BB13D54E /* BluetoothScanner.swift */,
+				C55065568A6B90A3F8429A95 /* ContentView.swift */,
+				14DB60762C25DD641C63D1F4 /* DetailView.swift */,
+				336D86FF787F401C0A103424 /* EMAFilter.swift */,
+				E3A40C9EF985C89CF1A3717A /* Models.swift */,
+				B8DFDDE74B67EADC9EC5D743 /* Parsers.swift */,
+				C1993366CEED59F0BBF6B044 /* SettingsView.swift */,
+				D2EB953B11E46E9430EE2C50 /* UIKitShim.swift */,
+			);
+			name = BeaconFusion;
+			path = Sources/BeaconFusion;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C46867CAAE478976F186DD89 /* BeaconFusion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6182355D7BA078810F3B099A /* Build configuration list for PBXNativeTarget "BeaconFusion" */;
+			buildPhases = (
+				6B1F239943D597F3DD4FAAC2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BeaconFusion;
+			packageProductDependencies = (
+			);
+			productName = BeaconFusion;
+			productReference = 3B23E634AD113FE69CC016F5 /* BeaconFusion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A686102E59E17002390D52EF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					C46867CAAE478976F186DD89 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 054E08922B33A58FBE49EBC7 /* Build configuration list for PBXProject "BeaconFusion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 16DF8E0DF16F23897397F88D;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C46867CAAE478976F186DD89 /* BeaconFusion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6B1F239943D597F3DD4FAAC2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D13C5A5E1FDE871EB8EEBA00 /* AppState.swift in Sources */,
+				4682F5F5023B550C5161133D /* BeaconFusionApp.swift in Sources */,
+				CDB3A480E6FD3010E46500E3 /* BluetoothScanner.swift in Sources */,
+				8ED9E4FFC27776A32CC71B38 /* ContentView.swift in Sources */,
+				F2E7335DBDFEECAF7A5A32BB /* DetailView.swift in Sources */,
+				7BA2A50017AF5782A72E0B45 /* EMAFilter.swift in Sources */,
+				CC9F60D0107A642D0064962D /* Models.swift in Sources */,
+				3EA3CC85F63BC83D7D0DA43E /* Parsers.swift in Sources */,
+				2EFDC1F855A1F36E8CFD39ED /* SettingsView.swift in Sources */,
+				D6925FDA7FD421C494CC7867 /* UIKitShim.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1DD486371F7F7248244A1B02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.beaconfusion;
+				PRODUCT_NAME = BeaconFusion;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5A8A555B52E66C571590D9F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.beaconfusion;
+				PRODUCT_NAME = BeaconFusion;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A5351EAAC334F54DE1737275 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/BeaconFusion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = A2B8S7KFL7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.co.fujilogi.Beacons;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FE0EC7454E9166F123E402F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Resources/BeaconFusion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = A2B8S7KFL7;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = jp.co.fujilogi.Beacons;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		054E08922B33A58FBE49EBC7 /* Build configuration list for PBXProject "BeaconFusion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DD486371F7F7248244A1B02 /* Debug */,
+				5A8A555B52E66C571590D9F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6182355D7BA078810F3B099A /* Build configuration list for PBXNativeTarget "BeaconFusion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5351EAAC334F54DE1737275 /* Debug */,
+				FE0EC7454E9166F123E402F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A686102E59E17002390D52EF /* Project object */;
+}
